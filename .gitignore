@@ -8,6 +8,6 @@ yarn-error.log
 .DS_Store
 npm-debug.log
 .idea
-.env
 admin/src/plugins-dev.js
 admin/src/plugins.js
+config.bat
